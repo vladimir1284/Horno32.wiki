@@ -1,5 +1,3 @@
-# HeatingController Class Documentation
-
 ## Overview
 
 The `HeatingController` class provides intelligent PWM-based power control for heating elements with built-in I²t (current-squared-time) protection and temperature compensation. Designed for ESP32 microcontrollers, it ensures safe operation of resistive heating elements by preventing thermal overload while maximizing performance.
