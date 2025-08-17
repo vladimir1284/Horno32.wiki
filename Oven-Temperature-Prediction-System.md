@@ -1,5 +1,3 @@
-# Oven Temperature Prediction System
-
 ## Overview
 
 The Oven Temperature Prediction System is a C++ library designed for ESP32 microcontrollers that predicts when an oven will reach a target temperature within the next 5 minutes. The system models the oven as a first-order exponential system and uses real-time parameter estimation to provide accurate predictions.
